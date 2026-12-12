@@ -1,4 +1,4 @@
-# Evently — Event Ticket Booking System
+﻿# Evently â€” Event Ticket Booking System
 
 A full-stack event ticket booking SPA built for the Incubyte TDD Kata.
 
@@ -71,4 +71,14 @@ For AI-assisted commits, include a short explanation and a `Co-authored-by` trai
 ### Login / registration
 ![Evently login screen](screenshots/login-screen.png)
 
-Capture additional screenshots after signing in to show the upcoming-events list, booking flow, My Bookings page and admin event-management panel. The login screenshot is included; authenticated screenshots still need to be captured with your own test account.
+Authenticated demo screenshots are included: events dashboard, booking flow, My Bookings and admin event-management panel. These were captured using the local demo account documented below.
+
+
+### Local demo account
+
+- Email: evently.demo@example.com
+- Password: EventlyDemo!2026
+- Role: admin
+
+This account and the sample Bengaluru Music & Arts Festival event are local demonstration data only. Change or remove the demo credentials before any public deployment.
+
