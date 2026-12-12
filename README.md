@@ -64,3 +64,11 @@ For AI-assisted commits, include a short explanation and a `Co-authored-by` trai
 - The admin promotion script is for local assessment use only; production requires controlled admin provisioning.
 - SQLite is suitable for local evaluation. Use PostgreSQL and add concurrent booking integration tests before production.
 - Add deployment secrets, HTTPS, rate limiting, structured logging and stronger concurrency controls before production use.
+
+
+## Screenshots
+
+### Login / registration
+![Evently login screen](screenshots/login-screen.png)
+
+Capture additional screenshots after signing in to show the upcoming-events list, booking flow, My Bookings page and admin event-management panel. The login screenshot is included; authenticated screenshots still need to be captured with your own test account.
