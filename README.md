@@ -1,4 +1,4 @@
-﻿# Evently â€” Event Ticket Booking System
+# Evently — Event Ticket Booking System
 
 A full-stack event ticket booking SPA built for the Incubyte TDD Kata.
 
@@ -55,7 +55,7 @@ pytest -v --junitxml=test-report.xml
 ## My AI Usage
 ChatGPT was used as an AI pair-programming assistant to help break down the supplied requirements, draft an initial test suite and application scaffold, review validation and authorization rules, troubleshoot test/build failures, and improve documentation. I reviewed and ran the implementation and am responsible for understanding and explaining it. AI assistance must be disclosed accurately.
 
-The assessment requires the complete, unedited AI chat exports for every session to be included in `prompts/`. Add the original exports before submission; do not replace them with summaries.
+The assessment asks for complete, unedited AI chat exports for every session to be included in `prompts/`. The ChatGPT data export was requested on 12 December 2026, and OpenAI has confirmed that preparation has started; the download email has not arrived yet. **The original exports are therefore not included in this package yet.** Add them to `prompts/` before submission if they arrive. Do not treat the README or this status note as a substitute for the original conversations.
 
 ## Git co-authorship
 For AI-assisted commits, include a short explanation and a `Co-authored-by` trailer naming the AI assistant.
@@ -65,20 +65,25 @@ For AI-assisted commits, include a short explanation and a `Co-authored-by` trai
 - SQLite is suitable for local evaluation. Use PostgreSQL and add concurrent booking integration tests before production.
 - Add deployment secrets, HTTPS, rate limiting, structured logging and stronger concurrency controls before production use.
 
-
 ## Screenshots
 
 ### Login / registration
 ![Evently login screen](screenshots/login-screen.png)
 
-Authenticated demo screenshots are included: events dashboard, booking flow, My Bookings and admin event-management panel. These were captured using the local demo account documented below.
+### Events dashboard
+![Events dashboard](screenshots/events-dashboard.png)
 
+### Booking flow
+![Booking flow](screenshots/booking-flow.png)
 
-### Local demo account
+### Admin event-management panel
+![Admin event-management panel](screenshots/admin-panel.png)
 
+A separate My Bookings screenshot is not included because the current capture is byte-for-byte identical to the admin-panel screenshot. The four screenshots above are the distinct images currently present.
+
+## Local demo account
 - Email: evently.demo@example.com
 - Password: EventlyDemo!2026
 - Role: admin
 
 This account and the sample Bengaluru Music & Arts Festival event are local demonstration data only. Change or remove the demo credentials before any public deployment.
-
