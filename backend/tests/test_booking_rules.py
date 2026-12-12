@@ -1,4 +1,4 @@
-from datetime import datetime, timedelta, timezone
+﻿from datetime import datetime, timedelta, timezone
 
 from fastapi.testclient import TestClient
 
@@ -60,7 +60,7 @@ def test_admin_can_create_event_and_duplicate_code_is_rejected():
     from app.database import SessionLocal
     db = SessionLocal()
     db.add(User(name="Admin", email="admin@example.com",
-                password_hash=hash_password("AdminPass123!"), role="admin"))
+                password_hash=hash_password("StrongPass123!"), role="admin"))
     db.commit()
     db.close()
     token = login("admin@example.com")
@@ -75,7 +75,7 @@ def test_booking_reduces_seats_and_cancel_restores_them():
     from app.models import User
     from app.security import hash_password
     admin.add(User(name="Admin", email="admin@example.com",
-                   password_hash=hash_password("AdminPass123!"), role="admin"))
+                   password_hash=hash_password("StrongPass123!"), role="admin"))
     admin.commit()
     admin.close()
     admin_token = login("admin@example.com")
@@ -96,7 +96,7 @@ def test_invalid_ticket_count_does_not_change_inventory():
     from app.security import hash_password
     db = SessionLocal()
     db.add(User(name="Admin", email="admin@example.com",
-                password_hash=hash_password("AdminPass123!"), role="admin"))
+                password_hash=hash_password("StrongPass123!"), role="admin"))
     db.commit()
     db.close()
     admin_token = login("admin@example.com")
@@ -106,3 +106,4 @@ def test_invalid_ticket_count_does_not_change_inventory():
     response = client.post(f"/api/events/{event['id']}/book", json={"tickets": 11}, headers=auth(token))
     assert response.status_code == 400
     assert client.get("/api/events", headers=auth(token)).json()[0]["seats_available"] == 10
+
